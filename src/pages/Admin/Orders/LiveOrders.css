@@ -1,0 +1,330 @@
+/* ========================= */
+/* LIVE ORDERS PAGE */
+/* ========================= */
+
+.live-orders {
+  padding: 20px;
+  background: var(--bg);
+  min-height: 100vh;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+.live-orders h3 {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 800;
+  margin-bottom: 22px;
+  color: var(--text);
+}
+
+/* ========================= */
+/* ORDER CARD */
+/* ========================= */
+
+.order-card {
+  background: var(--card);
+  border-radius: var(--radius-lg);
+  padding: 16px 18px;
+  margin: 14px auto;
+  max-width: 520px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-md);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.order-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.12);
+}
+
+/* ========================= */
+/* HEADER */
+/* ========================= */
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.order-header h4 {
+  font-size: 18px;
+  font-weight: 800;
+  margin: 0;
+}
+
+/* ========================= */
+/* STATUS BADGE */
+/* ========================= */
+
+.status {
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.status.pending {
+  background: #fff7ed;
+  color: #c2410c;
+}
+
+.status.preparing {
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+
+.status.completed {
+  background: #ecfdf5;
+  color: var(--success);
+}
+
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+
+.order-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.order-meta {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.order-total {
+  font-size: 18px;
+  font-weight: 900;
+  color: var(--success);
+}
+
+/* ========================= */
+/* EMPTY STATE */
+/* ========================= */
+
+.empty {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 15px;
+  color: var(--muted);
+}
+
+/* ========================= */
+/* META */
+/* ========================= */
+
+.order-meta {
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+/* ========================= */
+/* ORDER DETAILS */
+/* ========================= */
+
+.order-details ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 8px 0;
+}
+
+.order-details li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 8px 4px;
+}
+
+.order-details li:not(:last-child) {
+  border-bottom: 1px solid var(--border);
+}
+
+/* ========================= */
+/* ADDONS */
+/* ========================= */
+
+.addons {
+  margin-top: 10px;
+}
+
+.addons strong {
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 6px;
+  display: block;
+}
+
+.addons ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.addons li {
+  font-size: 14px;
+  font-weight: 600;
+  padding: 6px 8px;
+  margin-bottom: 6px;
+  background: #fff7ed;
+  border-radius: 8px;
+}
+
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+
+.order-footer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 12px;
+}
+
+.order-total {
+  font-size: 18px;
+  font-weight: 900;
+  color: var(--success);
+}
+
+/* ========================= */
+/* STATUS BADGES (LIVE ONLY) */
+/* ========================= */
+
+.status {
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 800;
+  text-transform: capitalize;
+}
+
+.status.pending {
+  background: #fff7ed;
+  color: #c2410c;
+}
+
+.status.preparing {
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+
+.status.completed {
+  background: #ecfdf5;
+  color: var(--success);
+}
+
+/* ========================= */
+/* LIVE CARD EMPHASIS */
+/* ========================= */
+
+.order-card {
+  cursor: pointer;
+  animation: fadeIn 0.25s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.header-right {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+/* ITEMS */
+.order-details ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 8px 0;
+}
+
+.order-details li {
+  display: flex;
+  justify-content: space-between;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 8px 4px;
+}
+
+.order-details li:not(:last-child) {
+  border-bottom: 1px solid var(--border);
+}
+
+/* ADDONS */
+.addons {
+  margin-top: 12px;
+}
+
+.addons strong {
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 6px;
+  display: block;
+}
+
+.addons ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.addons li {
+  font-size: 14px;
+  font-weight: 600;
+  padding: 6px 8px;
+  margin-bottom: 6px;
+  background: #fff7ed;
+  border-radius: 8px;
+}
+
+.chef-chip {
+  background: #ecfeff;
+  color: #0369a1;
+  border: 1px solid #67e8f9;
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.modal {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  min-width: 300px;
+}
+
+.modal.danger h3 {
+  color: #c0392b;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+}
